@@ -3884,9 +3884,9 @@ async def _project_tabs_view(
                             "content decay reports, KPI history, outreach targets, and internal linking status.",
                             variant="caption",
                         ),
-                        ui.Link(
-                            label=f"💾 Download {site_id}-export.json",
-                            href=data_uri,
+                        ui.Html(
+                            f'<a href="{data_uri}" download="{site_id}-export.json" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 16px;background-color:#2563eb;color:#ffffff;border-radius:6px;text-decoration:none;font-weight:500;font-size:14px;cursor:pointer;">💾 Download {site_id}-export.json</a>',
+                            sandbox=True,
                         ),
                         ui.Text(
                             "Or copy the raw JSON directly:",
